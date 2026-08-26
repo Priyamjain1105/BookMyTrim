@@ -6,6 +6,9 @@ from flask_bcrypt import Bcrypt
 import os
 from dotenv import load_dotenv
 import cloudinary
+from urllib.parse import quote_plus
+
+
 
 load_dotenv()
 cloudinary.config(
@@ -22,7 +25,11 @@ bcrypt = Bcrypt()
 def create_app():
     app = Flask(__name__, template_folder='templates')
     #app.config['SQLALCHEMY_DATABASE_URI'] = f'mysql+pymysql://avnadmin:{os.getenv("DB_PASSWORD")}@mysql-3b0838a6-priyamjainsocial-b642.i.aivencloud.com:27509/defaultdb'
-    app.config['SQLALCHEMY_DATABASE_URI'] = f'mysql+pymysql://avnadmin:{os.getenv("DB_PASSWORD")}@mysql-385dcef2-priyamjainofficial-5a14.a.aivencloud.com:25845/defaultdb'
+    db_password = quote_plus(os.getenv("DB_PASSWORD", ""))
+
+    app.config['SQLALCHEMY_DATABASE_URI'] = (
+    f'mysql+pymysql://avnadmin:{db_password}'
+    f'@mysql-385dcef2-priyamjainofficial-5a14.a.aivencloud.com:25845/defaultdb')
     #app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///./blueprints.db'
     app.config['SECRET_KEY'] = 'some-secret-key'
     
