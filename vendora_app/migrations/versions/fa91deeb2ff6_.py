@@ -1,8 +1,8 @@
 """empty message
 
-Revision ID: e599ee0b8cd6
+Revision ID: fa91deeb2ff6
 Revises: 
-Create Date: 2026-03-27 11:17:55.126850
+Create Date: 2026-08-26 18:44:04.076053
 
 """
 from alembic import op
@@ -10,7 +10,7 @@ import sqlalchemy as sa
 from sqlalchemy.dialects import sqlite
 
 # revision identifiers, used by Alembic.
-revision = 'e599ee0b8cd6'
+revision = 'fa91deeb2ff6'
 down_revision = None
 branch_labels = None
 depends_on = None
@@ -89,6 +89,7 @@ def upgrade():
     sa.Column('rating', sa.Integer(), nullable=True),
     sa.Column('review', sa.Text(), nullable=True),
     sa.Column('status', sa.String(length=50), nullable=True),
+    sa.Column('service_cost', sa.Integer(), nullable=True),
     sa.Column('sentiment', sa.String(length=20), nullable=True),
     sa.ForeignKeyConstraint(['customer_id'], ['customer.id'], ),
     sa.ForeignKeyConstraint(['service_id'], ['service.id'], ),
