@@ -1,8 +1,8 @@
-# 🌐 Vendora — AI-Powered Service Marketplace
+# 🌐 BookMyTrim (Previously Vendora) — AI-Powered Service Marketplace
 
 > **Designing intelligent systems, not just building features.**
 
-Vendora is a full-stack service marketplace that connects customers with vendors while leveraging **Machine Learning for personalization** and **Deep Learning for sentiment understanding**.
+BookMyTrim  is a full-stack service marketplace that connects customers with vendors while leveraging **Machine Learning for personalization** and **Deep Learning for sentiment understanding**.
 
 This project is built to demonstrate **real-world system design thinking** — combining:
 
