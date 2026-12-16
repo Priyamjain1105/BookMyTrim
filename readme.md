@@ -2,6 +2,13 @@
 
 > **Designing intelligent systems, not just building features.**
 
+### Detailed Documentation
+<p align = 'middle'>
+<a  href="https://lnkd.in/p/gZ9VU9TH">
+<img width="609" height="790" alt="image" src="https://github.com/user-attachments/assets/cd3b16f4-00a3-4e38-bdf7-2163217926b1" />
+</a>
+</p>
+
 BookMyTrim  is a full-stack service marketplace that connects customers with vendors while leveraging **Machine Learning for personalization** and **Deep Learning for sentiment understanding**.
 
 This project is built to demonstrate **real-world system design thinking** — combining:
