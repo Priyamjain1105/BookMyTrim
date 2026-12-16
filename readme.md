@@ -1,4 +1,6 @@
-# 🌐 BookMyTrim (Previously Vendora) — AI-Powered Service Marketplace
+# 💆🏻‍♀️ BookMyTrim (Previously Vendora) — AI-Powered Service Marketplace
+> ### Smart salon suggestions and online booking for you, plus a business dashboard for owners
+<img width="1920" height="1080" alt="BookMyTrim (1)" src="https://github.com/user-attachments/assets/b16d7050-d4c0-486d-81d4-08398ab710a0" />
 
 > **Designing intelligent systems, not just building features.**
 
