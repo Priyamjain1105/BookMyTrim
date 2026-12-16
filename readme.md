@@ -5,7 +5,7 @@
 ### Detailed Documentation
 <p align = 'middle'>
 <a  href="https://lnkd.in/p/gZ9VU9TH">
-<img width="609" height="790" alt="image" src="https://github.com/user-attachments/assets/cd3b16f4-00a3-4e38-bdf7-2163217926b1" />
+<img width="609"  alt="image" src="https://github.com/user-attachments/assets/cd3b16f4-00a3-4e38-bdf7-2163217926b1" />
 </a>
 </p>
 
